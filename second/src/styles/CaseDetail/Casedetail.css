@@ -1,0 +1,40 @@
+.dark-input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background: linear-gradient(135deg, #020617, #020617);
+  color: #e5e7eb;
+  outline: none;
+}
+.blue-btn {
+  background: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.blue-btn:hover {
+  background: #1d4ed8;
+}
+.hearings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* override full width */
+.add-hearing-btn {
+  width: auto !important;
+  padding: 6px 14px;
+  font-size: 13px;
+  height: 34px;
+}
+
+

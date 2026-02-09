@@ -1,0 +1,189 @@
+/* AI Drafting Workspace - Global Animations & Styles */
+
+/* Spinner Animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Hover Effects */
+.generate-button:hover:not(:disabled) {
+  background-color: #fcd34d !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(250, 204, 21, 0.3);
+}
+
+.action-button:hover:not(:disabled) {
+  background-color: #475569 !important;
+  transform: translateY(-1px);
+}
+
+.final-button:hover:not(:disabled) {
+  background-color: #15803d !important;
+}
+
+.download-button:hover:not(:disabled) {
+  background-color: #1e293b !important;
+  border-color: #facc15 !important;
+}
+
+.notification:hover {
+  background-color: #334155 !important;
+}
+
+.avatar:hover {
+  transform: scale(1.05) !important;
+}
+
+.dropdown .item:hover {
+  background-color: #1e293b !important;
+  color: #facc15 !important;
+}
+
+.notifPanel .notifText:hover {
+  background-color: #1e293b !important;
+  color: #facc15 !important;
+}
+
+/* Focus States */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #facc15 !important;
+  box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.1) !important;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Disabled State */
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Transitions */
+button,
+select,
+input,
+textarea {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+  .mainContent {
+    grid-template-columns: 280px 1fr 300px !important;
+  }
+}
+
+@media (max-width: 1200px) {
+  .mainContent {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto auto auto;
+  }
+  
+  .leftPanel,
+  .rightPanel {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    padding: 0 16px !important;
+  }
+  
+  .appName {
+    font-size: 18px !important;
+  }
+  
+  .logoContainer {
+    width: 35px !important;
+    height: 35px !important;
+  }
+  
+  .pageTitle {
+    font-size: 22px !important;
+  }
+  
+  .pageContent {
+    padding: 12px !important;
+  }
+}
+
+/* Loading State */
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Success/Error States */
+.success-message {
+  background-color: #064e3b;
+  color: #6ee7b7;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #065f46;
+}
+
+.error-message {
+  background-color: #450a0a;
+  color: #fca5a5;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #7f1d1d;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Pulse Animation for Notifications */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.pulse {
+  animation: pulse 2s ease-in-out infinite;
+}

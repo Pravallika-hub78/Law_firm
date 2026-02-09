@@ -1,0 +1,7 @@
+/* Import all styles */
+@import './global.css';
+@import './sidebar.css';
+@import './topbar.css';
+@import './card.css';
+@import './table.css';
+@import './modal.css';

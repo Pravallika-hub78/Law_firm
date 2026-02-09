@@ -1,0 +1,48 @@
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #020617, #0f172a);
+  border-right: 1px solid #1e293b;
+  padding: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.brandIcon {
+  stroke: #facc15;
+  width: 36px;
+  height: 36px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  color: #cbd5f5;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.navLink:hover {
+  background: #1e293b;
+  color: #facc15;
+}
+
+.navLink.active {
+  background: #1e293b;
+  color: #facc15;
+}

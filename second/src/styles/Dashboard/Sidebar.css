@@ -1,0 +1,19 @@
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #cbd5f5;
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  background: #facc15;     /* yellow box */
+  color: #020617;          /* dark text */
+}
+
+.sidebar-item:hover svg {
+  color: #020617;
+}

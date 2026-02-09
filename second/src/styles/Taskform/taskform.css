@@ -1,0 +1,119 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #020617;
+  color: #e5e7eb;
+  font-family: "Segoe UI", system-ui;
+}
+/* Task Form*/
+.layout-main {
+  flex: 1;
+}
+.page-content {
+  padding: 24px;
+  max-width: 1000px;
+}
+.task-form-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.task-form-title {
+  margin-bottom: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.task-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+  font-size: 13px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: #020617;
+  color: white;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.form-label-optional {
+  font-size: 12px;
+  color: #64748b;
+  margin-left: 4px;
+}
+
+.form-input,
+.form-select {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  color: #e5e7eb;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  width: 100%;
+  font-family: inherit;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-textarea {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  color: #e5e7eb;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.form-select option {
+  background: #0f172a;
+  color: #e5e7eb;
+}

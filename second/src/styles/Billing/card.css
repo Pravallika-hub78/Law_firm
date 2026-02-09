@@ -1,0 +1,23 @@
+/* Card and Stats Styles */
+.stats {
+  display: flex;
+  gap: 16px;
+}
+
+.card {
+  flex: 1; /* all cards equal width */
+  background: #0b1220;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+}

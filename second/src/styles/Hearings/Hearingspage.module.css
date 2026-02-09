@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  height: 100vh;        /* full screen height */
+  overflow: hidden;    /* prevent body scroll */
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Only this section scrolls */
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.calendarLayout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.calendarColumn {
+  flex: 0 0 600px;   /* calendar fixed width */
+}
+
+.detailsColumn {
+  flex: 1;           /* details takes remaining width */
+  min-width: 320px;
+}

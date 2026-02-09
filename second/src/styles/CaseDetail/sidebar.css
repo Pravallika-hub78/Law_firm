@@ -1,0 +1,26 @@
+.sidebar {
+  width: 220px;
+  background: #0f172a;
+  padding: 20px;
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+.nav a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  color: #94a3b8;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nav a.active {
+  color: #facc15;
+  font-weight: 600;
+}

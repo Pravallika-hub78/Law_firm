@@ -1,0 +1,163 @@
+export const topbarStyles = {
+  topbar: {
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    right: 0,
+    height: '60px',
+    backgroundColor: '#1e293b',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    padding: '0 24px',
+    boxShadow: '0 2px 8px rgba(0,0,0,0.3)',
+    zIndex: 1000,
+    gap: '24px',
+  },
+
+  // Logo Section
+  logoSection: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '12px',
+    minWidth: 'fit-content',
+  },
+  logoContainer: {
+    width: '40px',
+    height: '40px',
+    backgroundColor: '#0f172a',
+    borderRadius: '8px',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    border: '2px solid #facc15',
+  },
+  appName: {
+    fontSize: '22px',
+    fontWeight: '700',
+    color: '#f8fafc',
+    letterSpacing: '0.5px',
+  },
+
+  // Search Section
+  topLeft: {
+    flex: 1,
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    maxWidth: '600px',
+  },
+  searchBox: {
+    position: 'relative',
+    width: '100%',
+  },
+  searchInput: {
+    width: '100%',
+    padding: '10px 40px 10px 16px',
+    backgroundColor: '#0f172a',
+    border: '1px solid #334155',
+    borderRadius: '8px',
+    color: '#f8fafc',
+    fontSize: '14px',
+    outline: 'none',
+    transition: 'all 0.2s',
+  },
+  searchIcon: {
+    position: 'absolute',
+    right: '12px',
+    top: '50%',
+    transform: 'translateY(-50%)',
+    color: '#64748b',
+  },
+
+  // Right Section
+  topRight: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '20px',
+  },
+
+  // Notifications
+  notification: {
+    position: 'relative',
+    cursor: 'pointer',
+    padding: '8px',
+    borderRadius: '6px',
+    transition: 'background-color 0.2s',
+  },
+  notifCount: {
+    position: 'absolute',
+    top: '2px',
+    right: '2px',
+    backgroundColor: '#ef4444',
+    color: '#fff',
+    borderRadius: '10px',
+    padding: '2px 6px',
+    fontSize: '11px',
+    fontWeight: 'bold',
+    minWidth: '18px',
+    textAlign: 'center',
+  },
+  notifPanel: {
+    position: 'absolute',
+    top: '45px',
+    right: 0,
+    width: '300px',
+    backgroundColor: '#0f172a',
+    border: '1px solid #334155',
+    borderRadius: '8px',
+    boxShadow: '0 4px 12px rgba(0,0,0,0.4)',
+    maxHeight: '400px',
+    overflowY: 'auto',
+    zIndex: 1001,
+  },
+  notifText: {
+    padding: '12px 16px',
+    color: '#cbd5e1',
+    fontSize: '14px',
+    borderBottom: '1px solid #1e293b',
+    transition: 'background-color 0.2s',
+  },
+
+  // Avatar
+  A: {
+    position: 'relative',
+  },
+  avatar: {
+    width: '38px',
+    height: '38px',
+    borderRadius: '50%',
+    backgroundColor: '#facc15',
+    color: '#0f172a',
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    fontWeight: 'bold',
+    fontSize: '16px',
+    cursor: 'pointer',
+    transition: 'transform 0.2s',
+    border: '2px solid #334155',
+  },
+
+  // Dropdown
+  dropdown: {
+    position: 'absolute',
+    top: '48px',
+    right: 0,
+    width: '180px',
+    backgroundColor: '#0f172a',
+    border: '1px solid #334155',
+    borderRadius: '8px',
+    boxShadow: '0 4px 12px rgba(0,0,0,0.4)',
+    overflow: 'hidden',
+    zIndex: 1001,
+  },
+  item: {
+    padding: '12px 16px',
+    color: '#cbd5e1',
+    fontSize: '14px',
+    cursor: 'pointer',
+    transition: 'background-color 0.2s',
+    borderBottom: '1px solid #1e293b',
+  },
+};

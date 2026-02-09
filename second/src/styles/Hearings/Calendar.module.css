@@ -1,0 +1,71 @@
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+
+  width: 520px;        /* ✅ match screenshot */
+  flex-shrink: 0;      /* ✅ prevents collapsing */
+}
+
+
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.calendarHeader h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.monthButton {
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  font-family: inherit;
+}
+
+.monthButton:hover {
+  background: #334155;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 90px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.day:hover {
+  border-color: #facc15;
+}
+
+.day strong {
+  font-size: 18px;
+  display: block;
+}
+
+.dayCount {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 8px;
+}

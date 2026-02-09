@@ -1,0 +1,43 @@
+/* ===============================
+   PAGE CONTAINER
+================================ */
+.ai-chat-container {
+  max-width: 1100px;
+  height: 85vh;
+  margin: 30px auto;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.ai-chat-title {
+  color: #f8fafc;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 10px;
+}
+
+/* ===============================
+   CHAT BOX
+================================ */
+.ai-chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+}
+
+/* ===============================
+   MESS */

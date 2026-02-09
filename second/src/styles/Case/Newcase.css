@@ -1,0 +1,125 @@
+/* NewCase.css */
+
+.newcase-wrapper {
+  display: flex;
+  height: 100vh;
+  background: #f4f6fb;
+}
+
+/* main content */
+.newcase-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* page body */
+.newcase-body {
+  padding: 24px 32px;
+  overflow-y: auto;
+}
+
+/* card container */
+.newcase-card {
+  background: white;
+  border-radius: 10px;
+  padding: 24px 28px;
+  max-width: 1000px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+/* headings */
+
+.newcase-card h2 {
+  margin-bottom: 20px;
+}
+
+.newcase-card h4 {
+  margin: 20px 0 10px;
+  color: #444;
+}
+
+/* grid for inputs */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* inputs */
+
+.newcase-card input,
+.newcase-card select,
+.newcase-card textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.newcase-card textarea {
+  grid-column: span 3;
+  resize: none;
+}
+
+.newcase-card input:focus,
+.newcase-card select:focus,
+.newcase-card textarea:focus {
+  border-color: #6366f1;
+}
+
+/* section divider */
+
+.newcase-card hr {
+  margin: 22px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* buttons */
+
+.actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #e5e7eb;
+}
+
+.btn.primary {
+  background: #6366f1;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* responsive */
+
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .newcase-card textarea {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newcase-card textarea {
+    grid-column: span 1;
+  }
+}

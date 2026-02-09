@@ -1,0 +1,38 @@
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #1e293b;
+  font-size: 13px;
+  text-align: left;
+}
+td .action-buttons {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+td .action-buttons button {
+  width: auto !important;
+}
+
+
+th {
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: rgba(30, 41, 59, 0.3);
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}

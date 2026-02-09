@@ -1,0 +1,55 @@
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 14px 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hearingItem {
+  padding: 10px;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+}
+
+.caseName {
+  font-size: 1rem;
+  display: block;
+}
+
+.hearingDetails {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+.editButton {
+  margin-top: 6px;
+  background: #1e293b;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  font-family: inherit;
+}
+
+.editButton:hover {
+  background: #334155;
+}
+
